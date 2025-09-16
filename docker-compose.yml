@@ -1,0 +1,29 @@
+version: "3.9"
+
+services:
+  neo4j_db:
+    image: neo4j:5
+    container_name: neo4j_db
+    environment:
+      - NEO4J_AUTH=${NEO4J_USER}/${NEO4J_PASSWORD}
+    ports:
+      - "7687:7687"
+      - "7474:7474"
+    networks:
+      - my_net
+
+  express_backend:
+    build: .
+    container_name: express_backend
+    depends_on:
+      - neo4j_db
+    ports:
+      - "${EXPRESS_PORT}:3000"
+    networks:
+      - my_net
+
+networks:
+  my_net:
+    driver: bridge
+
+

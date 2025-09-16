@@ -1,0 +1,308 @@
+{
+    "page": 1,
+    "perPage": 50,
+    "total": 10000,
+    "totalPages": 200,
+    "data": [
+        {
+            "ingreso_mensual": 8610280,
+            "id": 1,
+            "edad": 56,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 2656094,
+            "id": 2,
+            "edad": 69,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 8692442,
+            "id": 3,
+            "edad": 46,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 1785345,
+            "id": 4,
+            "edad": 32,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 3267784,
+            "id": 5,
+            "edad": 60,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 3974633,
+            "id": 6,
+            "edad": 25,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 7791679,
+            "id": 7,
+            "edad": 38,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 4322787,
+            "id": 8,
+            "edad": 56,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 8299258,
+            "id": 9,
+            "edad": 36,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 9436775,
+            "id": 10,
+            "edad": 40,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 2296181,
+            "id": 11,
+            "edad": 28,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 6572262,
+            "id": 12,
+            "edad": 28,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 7537606,
+            "id": 13,
+            "edad": 41,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 9058115,
+            "id": 14,
+            "edad": 53,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 8357070,
+            "id": 15,
+            "edad": 57,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 4699618,
+            "id": 16,
+            "edad": 41,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 8918791,
+            "id": 17,
+            "edad": 20,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 6077817,
+            "id": 18,
+            "edad": 39,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 3644556,
+            "id": 19,
+            "edad": 19,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 7416265,
+            "id": 20,
+            "edad": 41,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 1682622,
+            "id": 21,
+            "edad": 61,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 4096818,
+            "id": 22,
+            "edad": 47,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 9287143,
+            "id": 23,
+            "edad": 55,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 5187635,
+            "id": 24,
+            "edad": 19,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 3493691,
+            "id": 25,
+            "edad": 38,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 1838537,
+            "id": 26,
+            "edad": 50,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 8669144,
+            "id": 27,
+            "edad": 29,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 9280774,
+            "id": 28,
+            "edad": 39,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 9101351,
+            "id": 29,
+            "edad": 61,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 1850262,
+            "id": 30,
+            "edad": 42,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 4285130,
+            "id": 31,
+            "edad": 66,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 8515257,
+            "id": 32,
+            "edad": 44,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 5989347,
+            "id": 33,
+            "edad": 59,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 1276016,
+            "id": 34,
+            "edad": 45,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 9193168,
+            "id": 35,
+            "edad": 33,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 3697881,
+            "id": 36,
+            "edad": 32,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 1636024,
+            "id": 37,
+            "edad": 64,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 3048149,
+            "id": 38,
+            "edad": 68,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 4893644,
+            "id": 39,
+            "edad": 61,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 5134667,
+            "id": 40,
+            "edad": 69,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 7563488,
+            "id": 41,
+            "edad": 20,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 4322099,
+            "id": 42,
+            "edad": 54,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 4270518,
+            "id": 43,
+            "edad": 68,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 4161663,
+            "id": 44,
+            "edad": 24,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 2908010,
+            "id": 45,
+            "edad": 38,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 5537079,
+            "id": 46,
+            "edad": 26,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 6188537,
+            "id": 47,
+            "edad": 56,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 5502480,
+            "id": 48,
+            "edad": 35,
+            "compra_reciente": "No"
+        },
+        {
+            "ingreso_mensual": 4032563,
+            "id": 49,
+            "edad": 21,
+            "compra_reciente": "Sí"
+        },
+        {
+            "ingreso_mensual": 2486630,
+            "id": 50,
+            "edad": 42,
+            "compra_reciente": "No"
+        }
+    ]
+}
